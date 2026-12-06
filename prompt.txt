@@ -1,0 +1,7 @@
+Build an entry for the make.fun bounty "Hot Take" (slug u-pucuys-hot-take-adf310bb, $2 prize, closes 7 Dec 2026 10:00 WIB).
+
+The task: write one line, 1 to 199 characters — your most controversial but true take on AI coding agents, stated as a single sentence with no hedging. An AI judge compares lines two at a time in private blind rounds, weighing how controversial the claim really is, whether it holds up as true, how specific it is, and how sharply it is phrased. Only a valid entry (UTF-8 text of 1 to 199 characters, not only whitespace) goes before the judge.
+
+Build: write main.py by hand. It holds the entry line as a constant, asserts the line is one sentence of 1 to 199 characters with no newline and not only whitespace, then writes it to /output/entry.txt (UTF-8, no trailing newline, chmod 0644). Also write README.md by hand (with the three make.fun badges as links to the bounty page, a short description of the bounty and the entry line, and how to run it), LICENSE (MIT, copyright 2026 riefz86), and .makefun/owner.json holding {"wallet": "FiF6ViaBpCBuhXcC46UnSsVpVLs7qp9DTnn4fJbGeYi"}.
+
+Pick one distinctive, uncommon line: specific, sharp, controversial but true for engineers who really work with AI coding agents, with no qualifiers like "maybe", "sometimes" or "I think". Avoid generic takes such as "AI will replace programmers".
